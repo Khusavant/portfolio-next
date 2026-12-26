@@ -20,7 +20,7 @@ Set these in the site's environment settings before building:
 | Variable | Value or purpose | Secret |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | `https://khusavant.me` | No |
-| `GROQ_MODEL` | `llama-3.3-70b-versatile` (confirm availability in your Groq account) | No |
+| `GROQ_MODEL` | `openai/gpt-oss-120b` (confirm availability in your Groq account) | No |
 | `AI_DAILY_LIMIT` | `50` | No |
 | `GROQ_API_KEY` | Your Groq API key | Yes |
 | `UPSTASH_REDIS_REST_URL` | Your Redis REST endpoint | Yes |
