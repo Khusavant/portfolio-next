@@ -1,0 +1,1 @@
+export default function LabLoading(){return <main id="main" className="loading-page section-width" role="status"><span className="eyebrow">SETTING UP THE LAB</span><div className="skeleton skeleton-heading"/><div className="skeleton skeleton-block"/><span className="sr-only">Loading the lab…</span></main>}

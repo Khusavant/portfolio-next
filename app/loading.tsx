@@ -1,0 +1,1 @@
+export default function Loading(){return <main id="main" className="loading-page section-width" role="status"><span className="eyebrow">OPENING THE NOTEBOOK</span><div className="skeleton skeleton-heading"/><div className="skeleton skeleton-line"/><div className="skeleton skeleton-block"/><span className="sr-only">Loading the page…</span></main>}

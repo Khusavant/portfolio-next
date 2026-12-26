@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function LabNav({active}:{active:string}){return <nav className="lab-nav" aria-label="Lab navigation"><Link href="/lab" aria-current={active==='overview'?'page':undefined}>Overview</Link><Link href="/lab/interface" aria-current={active==='interface'?'page':undefined}>Interface</Link><Link href="/lab/backend" aria-current={active==='backend'?'page':undefined}>Backend</Link><Link href="/lab/ai" aria-current={active==='ai'?'page':undefined}>AI integration</Link></nav>}

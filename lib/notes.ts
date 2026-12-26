@@ -1,0 +1,17 @@
+export const notes = [
+  { slug: 'an-agent-needs-a-pause-button', number: '01', category: 'AGENT DESIGN', title: 'An agent needs a pause button.', description: 'A small confirmation state makes a big difference when language becomes an action.', project: 'agentic-ai', sections: [
+    { title: 'The boundary is execution', text: 'Answering a question and closing an application have different consequences. A model can suggest an action, but a controller still has to decide whether that action should run. Agentic AI makes this boundary visible with a pending-action state for closing apps.' },
+    { title: 'A two-step interaction', text: 'When the controller encounters close_app, it stores the proposed command, asks for confirmation, and stops processing the remaining commands. The next user reply resolves or cancels the pending action. The model does not get to treat its own suggestion as approval.' },
+    { title: 'Where to take it next', text: 'A useful next step is to make confirmation policies explicit for every tool, test ambiguous replies, and define what should happen when a pending request expires. These are improvement ideas, not claims that the current beta already implements them.' },
+  ] },
+  { slug: 'one-memory-two-interfaces', number: '02', category: 'SYSTEM DESIGN', title: 'One memory. Two interfaces.', description: 'Connecting a web dashboard and a local voice agent without duplicating their state.', project: 'student-os', sections: [
+    { title: 'The shared object is the task', text: 'A reminder does not need to belong to a voice assistant or a dashboard. It belongs to the student. StudentOS uses a shared Supabase database so both entry points can operate on the same study plans, notes, and reminders.' },
+    { title: 'Different interfaces, different jobs', text: 'The dashboard is useful for reviewing a plan, uploading notes, and working through flashcards. Voice is useful when the student wants to capture a reminder without navigating a page. The Python layer also owns desktop tools that are outside the browser’s scope.' },
+    { title: 'The next engineering questions', text: 'Shared state introduces questions about authorization, concurrent edits, retries, and offline access. A shared database connects components, but it does not solve every consistency problem. Those are useful boundaries to investigate as the prototype develops.' },
+  ] },
+  { slug: 'a-prediction-is-not-a-workflow', number: '03', category: 'APPLIED ML', title: 'A prediction isn’t a workflow.', description: 'Why the interface around a model matters as much as showing its score.', project: 'neural-nexus', sections: [
+    { title: 'Start with the person using the result', text: 'A churn score tells a retention team that a customer might leave. It does not tell them which record to inspect, what factors matter, or what to do next. Neural Nexus connects predictions, explanations, and draft communications in a CRM.' },
+    { title: 'My part of the system', text: 'The capstone divides responsibilities across a team. My documented focus is full-stack development, LLM integration, and CRM. That means connecting the interface to backend data and giving generated retention text a useful place in the customer workflow.' },
+    { title: 'Keep a person in the loop', text: 'A generated email is a draft, not a decision. The interface should make the customer context and prediction understandable before someone uses a suggested message. Useful AI software needs a review path, not just a generate button.' },
+  ] },
+];

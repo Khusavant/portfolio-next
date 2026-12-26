@@ -1,0 +1,2 @@
+'use client';
+export default function ErrorPage({reset}:{reset:()=>void}){return <main id="main" className="empty-page section-width"><span className="eyebrow">SOMETHING INTERRUPTED THE PAGE</span><h1>Let’s try that again.</h1><p>The page couldn’t finish loading. You can retry or return home.</p><button className="button button-dark" onClick={reset}>Try again</button><a className="text-link" href="/">Return home ↗</a></main>}
