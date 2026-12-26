@@ -46,6 +46,8 @@ LLM answers are labeled separately from curated answers. The LLM gets only the v
 
 ## Deploy
 
+Production hosting is Appwrite Sites. See [DEPLOYMENT.md](DEPLOYMENT.md) for build settings, server-side secrets, domain setup, and launch checks.
+
 1. Review the public-facing biography, notes, résumé, and project role descriptions.
 2. Push the source to GitHub and connect it to a hosting provider that supports a Next.js Node.js server and API routes.
 3. Set `NEXT_PUBLIC_SITE_URL` to the final HTTPS domain. It controls sitemap URLs and the metadata base; it defaults to localhost during development.
