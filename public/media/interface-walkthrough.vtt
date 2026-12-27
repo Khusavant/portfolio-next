@@ -1,20 +1,29 @@
 WEBVTT
 
-00:00:00.705 --> 00:00:02.789
+00:00:00.593 --> 00:00:02.644
 A separate live study in motion, glass, and depth.
 
-00:00:02.789 --> 00:00:07.352
+00:00:02.644 --> 00:00:07.539
 The blur control changes the actual glass material.
 
-00:00:07.352 --> 00:00:12.045
-Chapter 1: a scroll-linked composition makes its entrance.
+00:00:07.539 --> 00:00:11.473
+Structure: give the interface a clear starting point.
 
-00:00:12.045 --> 00:00:16.687
-Chapter 2: translucent layers add depth. The workspace tabs are interactive.
+00:00:11.473 --> 00:00:15.400
+Motion: let the workspace follow the story at your pace.
 
-00:00:16.687 --> 00:00:20.200
-Chapter 3: the layers settle, and the review state gives the interaction a clear result.
+00:00:15.400 --> 00:00:19.444
+Material: glass creates depth while the content remains readable.
 
-00:00:20.200 --> 00:00:22.001
-Motion, material, and interaction each have a purpose.
+00:00:19.444 --> 00:00:25.211
+Interaction: tabs and review controls change real React state.
+
+00:00:25.211 --> 00:00:29.152
+AI integration: connect public context, APIs, and a useful interface.
+
+00:00:29.152 --> 00:00:30.971
+Review: responsive layouts, keyboard access, and reduced-motion support.
+
+00:00:30.971 --> 00:00:32.773
+A practical skill map connects the visual study to the rest of the portfolio.
 
