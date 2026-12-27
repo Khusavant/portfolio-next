@@ -12,7 +12,7 @@ const record=(s)=>{report.checks.push(s);console.log('PASS',s)};
 async function axe(name){const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();report.accessibility.push({name,violations:results.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))});await fs.writeFile('work/qa/report.json',JSON.stringify(report,null,2));console.log('AXE',name,results.violations.length)}
 await page.goto(base,{waitUntil:'networkidle'});await page.evaluate(()=>document.fonts.ready);
 await expect(page.getByRole('heading',{level:1})).toContainText('A little code.');
-await page.getByRole('button',{name:'INPUT',exact:false}).click();await expect(page.locator('.sketch-caption h3')).toContainText('A little curiosity');record('Hero nodes change their explanation');
+await page.getByRole('button',{name:'INPUT',exact:false}).click();await expect(page.locator('.sketch-caption h2')).toContainText('A little curiosity');record('Hero nodes change their explanation');
 await page.keyboard.press('Tab');await page.keyboard.press('Enter');record('Hero node interaction supports keyboard');
 await axe('desktop homepage');
 await page.screenshot({path:'work/qa/home-desktop.png',fullPage:true});

@@ -16,7 +16,7 @@ export function SystemSketch() {
    {stages.map((stage,i)=><button key={stage.file} onClick={()=>setActive(i)} className={`sketch-node node-${i} ${active===i?'selected':''}`} aria-pressed={active===i}><stage.icon size={20}/><span>{stage.file.split(' / ')[1]}</span>{active===i&&<span className="node-dot"/>}</button>)}
    <div className="sketch-center" aria-hidden="true"><span>k.</span></div>
   </div>
-  <div className="sketch-caption" aria-live="polite"><span className="mono">{s.file}</span><h3>{s.title}<span>↗</span></h3><p>{s.text}</p></div>
+  <div className="sketch-caption" aria-live="polite"><span className="mono">{s.file}</span><h2>{s.title}<span>↗</span></h2><p>{s.text}</p></div>
   <div className="paper-bottom"><span><span className="status-dot"/> A SMALL SYSTEM, MANY POSSIBILITIES</span><span>↖ CLICK A NODE</span></div>
  </div><div className="sketch-tape" aria-hidden="true"/><div className="sketch-under"><span className="mono">FIG. 01 — FROM IDEA TO SOMETHING REAL</span><ArrowRight size={15}/></div></div>;
 }
