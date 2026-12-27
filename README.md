@@ -87,3 +87,5 @@ Deployment review: Neural Nexus, FridgeVision, SplitWaise, the React shop, and W
 ## Interface field notes update
 
 The interface lab now uses the portfolio’s paper, ink, sage, and clay palette. Six scroll chapters cover structure, motion, material, interaction, AI integration, and review. A roughly nine-viewport desktop scroll range and chapter shortcuts give visitors time to read without intercepting wheel or touch input. Glass appears during the material stage. A requestAnimationFrame loop eases visual progress, and reduced-motion or motion-off modes remove the long pinned range. Skills are tied to this portfolio and documented projects; the actual model call remains in the AI lab.
+
+The interface lab uses GSAP ScrollTrigger for a scrubbed multi-stage timeline. Laptop scroll distance is longer than touch, touch scrub is tighter, and animation transforms run outside React. The reference is https://gsap.com/scroll/; original portfolio colors, content, and components are retained.

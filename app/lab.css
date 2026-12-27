@@ -42,3 +42,13 @@
 
 .short-screen-chapters{display:none}
 @media(max-width:640px) and (max-height:740px){.notebook-interface .motion-study{height:auto}.notebook-interface .motion-sticky{position:relative;top:0;height:auto;min-height:0;padding-block:35px}.notebook-interface .motion-narrative,.notebook-interface .interface-chapter-nav{display:none}.notebook-interface .glass-scene{height:auto;min-height:440px;flex:auto}.notebook-interface .glass-workspace{transform:none!important}.notebook-interface .scene-orbit{max-width:100%}.short-screen-chapters{display:block;padding-bottom:35px}.short-screen-chapters article{border-top:1px solid var(--line);padding-block:24px}.short-screen-chapters h2{font-size:27px;font-weight:500;line-height:1.25;margin-top:12px}.short-screen-chapters p{font-size:13px;color:var(--muted);line-height:1.8;margin-top:14px}.short-screen-chapters small{display:block;color:var(--muted);font-size:10px;margin-top:12px}}
+
+/* Pace follows input: generous reading room for a trackpad, less travel for touch. */
+.notebook-interface.motion-enabled .motion-study{height:1400svh}
+@media(pointer:coarse),(max-width:640px){.notebook-interface.motion-enabled .motion-study{height:550svh}.notebook-interface .glass-workspace{will-change:auto}}
+@media(max-width:640px) and (max-height:740px){.notebook-interface.motion-enabled .motion-study{height:auto}}
+@media(prefers-reduced-motion:reduce){.notebook-interface.motion-enabled .motion-study{height:auto}}
+
+.kinetic-type{position:absolute;left:-20%;top:0;display:flex;gap:35px;white-space:nowrap;pointer-events:none;z-index:-2;color:#8b9b7233;font-size:clamp(55px,9vw,125px);font-weight:600;letter-spacing:-5px;line-height:1}.kinetic-type span:nth-child(2){color:#b88b6a30}.notebook-interface .glass-scene{perspective:1000px}.notebook-interface .glass-workspace{transform-style:preserve-3d}.notebook-interface .scene-orbit{border-style:dashed;border-color:#8d9e6b55}.notebook-interface .motion-narrative h2{letter-spacing:-1.4px}@media(max-width:640px){.kinetic-type{top:15px;font-size:58px;letter-spacing:-3px;gap:20px}.notebook-interface .glass-workspace{transform-style:flat}}
+
+.kinetic-type{color:#71805b}.kinetic-type span:nth-child(2){color:#986747}
